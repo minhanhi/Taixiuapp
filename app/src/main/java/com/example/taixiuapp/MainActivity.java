@@ -69,7 +69,7 @@ public class MainActivity extends AppCompatActivity {
                 count++;
                 ivDice1.setImageResource(diceImages[random.nextInt(6)]);
                 ivDice2.setImageResource(diceImages[random.nextInt(6)]);
-                ivDice3.setImageResourm.ce(diceImages[random.nextInt(6)]);
+                ivDice3.setImageResource(diceImages[random.nextInt(6)]);
                 if (count < 15) { // Lắc trong 1.5 giây
                     handler.postDelayed(this, 100);
                 } else {
